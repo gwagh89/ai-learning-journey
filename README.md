@@ -1,26 +1,42 @@
-# AI Learning Journey 
+# AI Learning Journey 🚀
 
-Hi, I'm Gaurav 
+Hi, I'm Gaurav 👋
 
-I'm learning Artificial Intelligence, Machine Learning, and Deep Learning from scratch.
+I'm learning Artificial Intelligence, Machine Learning, and Deep Learning from scratch and building real-world projects.
+
+---
+
+Progress
 
 Day 1
 
-1. Setup Python, VS Code, Git
-2. Started learning basics
+* Setup Python, VS Code, Git
+* Learned Python basics
+* Variables, conditions, loops
+* Created first Python program
 
-Goal:
+Project Structure:
+
+ai-learning-journey/
+│
+├── 01-python-basics/
+│   ├── basic.py
+│   ├── conditions.py
+│   ├── loops.py
+│   ├── functions.py
+│   └── calculator.py
+
+
+---
+Goal
 
 To become an AI Engineer and build real-world AI projects.
 
+---
+
 Upcoming
 
-* Python Basics
+* Python Advanced Concepts
 * Machine Learning
 * Deep Learning
 * AI Voice Assistant
-
-*Python Basics
-	- Learned Python basics
-	- Variables, conditions, loops
-	- Created first Python program
