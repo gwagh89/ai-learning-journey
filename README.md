@@ -4,7 +4,8 @@ Hi, I'm Gaurav 👋
 
 I'm learning Artificial Intelligence, Machine Learning, and Deep Learning from scratch and building real-world projects.
 
----
+-----------------------------------------
+
 
 Progress
 
@@ -18,21 +19,21 @@ Day 1
 Project Structure:
 
 ai-learning-journey/
-│
-├── 01-python-basics/
-│   ├── basic.py
-│   ├── conditions.py
-│   ├── loops.py
-│   ├── functions.py
-│   └── calculator.py
+ 01-python-basics/
+  - basic.py
+  - conditions.py
+  - loops.py
+  - functions.py
+  - calculator.py
 
 
----
+-----------------------------------------
 Goal
 
 To become an AI Engineer and build real-world AI projects.
 
----
+-----------------------------------------
+
 
 Upcoming
 
