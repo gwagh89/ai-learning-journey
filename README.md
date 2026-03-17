@@ -19,3 +19,8 @@ Upcoming
 * Machine Learning
 * Deep Learning
 * AI Voice Assistant
+
+*Python Basics
+	- Learned Python basics
+	- Variables, conditions, loops
+	- Created first Python program
