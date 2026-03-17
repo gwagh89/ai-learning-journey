@@ -1,4 +1,4 @@
-# Day 2:Python Basics
+# Day 1:Python Basics
 
 #Variables
 
